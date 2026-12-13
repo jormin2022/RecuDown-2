@@ -13,7 +13,7 @@ Este proyecto consiste en una interfaz de usuario original desarrollada desde ce
 
 - **Modos de descarga flexibles:** Permite descargar varios vídeos simultáneamente (modo paralelo) o uno tras otro (modo en serie).
 - **Inyección y extracción de cookies (CDP):** Obtiene automáticamente las cookies de sesión y el *User-Agent* conectándose a tu navegador mediante el protocolo Chrome DevTools (CDP). Olvídate de copiar y pegar manualmente.
-- **Detección automática de navegadores:** Al iniciar, la aplicación busca navegadores basados ​​en Chromium (Chrome, Edge, Opera GX, Brave, Vivaldi, etc.) y los ejecuta en modo de depuración para facilitar el inicio de sesión.
+- **Detección automática de navegadores:** Al iniciar, la aplicación busca navegadores basados ​​en Chromium (Chrome, Edge, Opera GX, Opera, Brave, Vivaldi, etc.) y los ejecuta en modo de depuración para facilitar el inicio de sesión.
 - **Conversión automática de vídeos:** Si tienes instalado FFmpeg en tu sistema, la aplicación convertirá automáticamente los archivos `.ts` descargados a formato MP4 o MKV sin pérdida de calidad.
 - **Soporte multiidioma:** Interfaz totalmente traducida al inglés, español, portugués y ruso.
 - **Opciones de renombrado por fecha:** Organiza tus archivos automáticamente utilizando el formato Año-Mes-Día (AAAA-MM-DD), Día-Mes-Año (DD-MM-AAAA) o conservando el nombre original del vídeo.
