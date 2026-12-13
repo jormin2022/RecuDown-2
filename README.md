@@ -23,7 +23,7 @@ This project is an original user interface built from scratch. It uses the open-
 
 ## Requirements & Browser Compatibility
 
-- **Account:** To use this application, you must have a valid account; in the membership section of your account, it should state "premium."
+- **Account:** To use this application, you must have a valid trial account; in the membership section of your account, it should state "Premium."
 - **Browser Profile:** The app creates and configures a specific browser profile automatically. Ensure you are using this profile when logging in.
 - **Compatible Browsers:** Chrome, Edge, Brave, Opera, Opera GX, Slimjet, and Vivaldi (Chromium-based).
 - **Incompatible Browsers:** Firefox and Safari (these will not work with the CDP integration).
