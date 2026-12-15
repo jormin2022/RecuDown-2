@@ -22,7 +22,7 @@ Este proyecto consiste en una interfaz de usuario original desarrollada desde ce
 
 ## Requisitos y compatibilidad de navegadores
 
-- **Cuenta:** To use this application, you must have a valid trial account; your account’s membership section should indicate "premium." Trial accounts provide premium access for only 3 days.
+- **Cuenta:** Para utilizar esta aplicación, debes disponer de una cuenta de prueba valida, en tu cuenta en la sección membresía debe decir premium, las cuentas de pruebas solo dan 3 dias premium
 - **Perfil del navegador:** La aplicación crea y configura un perfil de navegador específico de forma automática. Asegúrate de estar usando este perfil cuando inicies sesión.
 - **Navegadores compatibles:** Chrome, Edge, Brave, Opera, Opera GX, Slimjet y Vivaldi (basados en Chromium).
 - **Navegadores incompatibles:** Firefox y Safari (estos no funcionarán con la integración del protocolo CDP).
