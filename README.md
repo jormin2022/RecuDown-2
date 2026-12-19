@@ -17,7 +17,7 @@ This project is an original user interface built from scratch. It uses the open-
 - **Automatic Browser Detection:** On startup, the app searches for Chromium-based browsers (Chrome, Edge, Opera GX, Opera, Brave, Vivaldi, etc.) and launches them in debug mode to facilitate logging in.
 - **Automatic Video Conversion:** If FFmpeg is installed on your system, the app will automatically convert downloaded `.ts` files to MP4 or MKV without losing quality.
 - **Multi-language Support:** Interface fully translated into English, Spanish, Portuguese, and Russian.
-- **Date-based Renaming Options:** Automatically organize your files using the Year-Month-Day format (YYYY-MM-DD), Day-Month-Year format (DD-MM-YYYY), or keep the original video name.
+- **Date-based Renaming Options:** Automatically organize your files using the Year-Month-Day format (Y/M/D), Day-Month-Year format (D/M/Y), or keep the original video name.
 - **Automatic Backups:** Saves a history of your last 10 download configurations in a `backup.txt` file, so you never lose your progress.
 - **Customizable UI:** Frameless window with an "Always on Top" option, a URL quantity selector, and confirmation sounds for clicks and completed downloads.
 
